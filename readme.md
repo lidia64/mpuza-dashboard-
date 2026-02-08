@@ -63,11 +63,12 @@ Code
 Clone the repository:
 
 bash
-git clone https://github.com/your-username/mpuza-dashboard.git
+git https://github.com/lidia64/mpuza-dashboard-.git
 Open dashboard.html in any modern browser.
 
 Ensure the style.css and img/ assets are in the same directory for proper styling and visuals.
 
 📖 Assignment Context
 This project was submitted as part of Activity 3: HTML and CSS, with the objective of recreating a home page UI mockup.
+
 The focus is on visual accuracy and layout translation rather than interactive functionality.
