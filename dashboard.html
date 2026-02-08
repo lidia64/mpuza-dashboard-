@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mpuza Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+              <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <nav class="navbar"> 
+        <!-- Left: Brand -->
+          <div class="brand">Mpuza</div> 
+          <!-- Middle: Links --> 
+           <div class="nav-links"> 
+            <div class="nav-item"> 
+                <i class="fa-solid fa-user-group"></i> <sup>10+</sup>
+                 <span>My Network</span> </div> 
+                 <div class="nav-item"> 
+                    <i class="fa-solid fa-book"></i> <sup>2</sup>
+                     <span>Courses</span>
+                    
+                </div> 
+                <div class="nav-item"> 
+                    <i class="fa-solid fa-bell"></i> <sup>7</sup> 
+                    <span>Notifications</span> 
+                </div> <div class="nav-item"> 
+                    <i class="fa-solid fa-thumbtack"></i> <sup>3</sup> 
+                    <span>Job Alerts</span> 
+                </div> </div>
+                 <!-- Center: Search --> 
+                  <div class="search-bar">
+                     <input type="text" placeholder=""> 
+                     <i class="fa-solid fa-magnifying-glass"></i> 
+                 </div> 
+                 <!-- Right: Menu --> 
+                  <div class="nav-right">
+                     <div class="menu">
+                        <span>Me</span> <i class="fa-solid fa-caret-down"></i>
+                     </div>
+                     <div class="btn">Become Refresher</div>
+                     <div class="menu">
+                        <i class="fa-solid fa-border-all"></i> <span>Switch to</span> <i class="fa-solid fa-caret-down"></i>
+                     </div>
+                  </div>
+               </nav>
+
+    <div class="page">
+        <aside class="sidebar-left">
+            <section class="card profile-card">
+                <div class="profile-cover"></div>
+                <div class="profile-body">
+                    <img class="profile-photo" src="img/person.jfif" alt="Profile">
+                    <h3>Lidia Uwineza</h3>
+                    <p class="notes"> Our team is committed to delivering 
+                        excellence through a shared passion for community."</p>
+                    <span class="headline">Add Headline</span>
+                </div>
+                <div class="profile-stats">                   <div class="stat-row">
+                        <span>My profile viewer</span>
+                        <strong>68</strong>
+                    </div>
+                    <div class="stat-row">
+                        <span>Job application</span>
+                        <strong>13</strong>
+                    </div>
+                    <div class="stat-row">
+                        <span>Recruiter interviewed</span>
+                        <strong>11</strong>
+                    </div>
+                    <div class="stat-row">
+                        <span>Saved favourite</span>
+                        <strong>01</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card company-card">
+                <div class="section-title">Company Page Info</div>
+                <button class="soft-btn">Create company page</button>
+                <div class="company-row">
+                    <img src="img/airtel.png" alt="Airtel" class="company-logo">
+                    <div>
+                        <h4>Airtel</h4>
+                        <div class="mini-stat">Page visits today <strong>99</strong></div>
+                        <div class="mini-stat">Page followers today <strong>06</strong></div>
+                        <div class="mini-stat">Applicants show interests <strong>11</strong></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card group-card">
+                <div class="section-title">Professional Group</div>
+                <button class="soft-btn">Create new group</button>
+            </section>
+        </aside>
+
+        <main class="feed">
+            <div class="feed-header">
+                <h2>Home</h2>
+                <i class="fa-solid fa-star"></i>
+            </div>
+
+            <section class="card composer">
+                <div class="composer-top">
+                    <img src="img/person.jfif" alt="User" class="composer-avatar">
+                    <p>I have a Job, I can post to support Jobless !</p>
+                </div>
+                <div class="composer-actions">
+                    <button class="soft-btn">Your Followers &#9660;</button>
+                    <span class="soft-chip">US$ 99.99 &#9660;</span>
+                    <button class="primary-btn">Post</button>
+                    <span class="muted">16,000 Jobless</span>
+                </div>
+            </section>
+
+            <section class="mini-grid">
+                <article class="card mini-card">
+                    <div class="mini-head">
+                         <img src="img/airtel.png" alt="" class="tag-logo">
+                        <span>Airtel Rwanda</span>
+                    </div>
+                    <p>Network & System Administrator</p>
+                    <button class="primary-btn small">Urgent Hiring !</button>
+                </article>
+                <article class="card mini-card">
+                    <div class="mini-head">
+                        <img src="img/twapela.PNG" alt="" class="tag-logo">
+                        <span>Twepea</span>
+                    </div>
+                    <p>Machine Learning Engineer</p>
+                    <button class="primary-btn small">Urgent Hiring !</button>
+                </article>
+                <article class="card mini-card">
+                    <div class="mini-head">
+                        <img src="img/orange.PNG" alt="" class="tag-logo">
+                        <span>Mpuza, Inc</span>
+                    </div>
+                    <p>Legal Officer</p>
+                    <button class="primary-btn small">Urgent Hiring !</button>
+                </article>
+            </section>
+
+            <section class="card job-card">
+                <div class="job-card">
+  <div class="job-header">
+    <div class="job-head">
+                    <button class="primary-btn small" style="width: 10rem; height: 1.6rem;"></button></button>
+
+
+                    <button class="ghost-pill"><i class="fa-solid fa-user-plus"></i>Follow</button>
+                </div>
+
+  <div class="job-details">
+    <div><input type="radio">Vacant Positions</div>
+    <div><input type="radio">Year Experience</div>
+    <div><input type="radio"> </div>
+  </div>
+
+   <div class="job-countdown">
+                    <div><strong>01</strong><span>Days</span></div>
+                    <div><strong>05</strong><span>Hours</span></div>
+                    <div><strong>44</strong><span>Minutes</span></div>
+                </div>
+
+  <div class="job-actions">
+
+    <button><i class="fa-solid fa-heart"> </i></button>
+    <button><i class="fa-solid fa-comment"></i> Comment</button>
+    <button><i class="fa-solid fa-share"></i> Share</button>
+    <button><i class="fa-solid fa-star"></i> Favourite</button>
+  </div>
+</div>
+
+            </section>
+
+            <section class="card job-card">
+                <div class="job-head">
+                    <div class="company-tag">
+                        <img src="img/green.PNG" alt="" class="tag-logo ">
+                        <span>One Acre Fund</span>
+                    </div>
+                    <button class="ghost-pill">Follow</button>
+                </div>
+               <div class="job-details">
+    <div><input type="radio">Vacant Positions</div>
+    <div><input type="radio">Year Experience</div>
+    <div><input type="radio"> </div>
+  </div>
+                <div class="job-countdown">
+                    <div><strong>01</strong><span>Days</span></div>
+                    <div><strong>05</strong><span>Hours</span></div>
+                    <div><strong>44</strong><span>Minutes</span></div>
+                </div>
+               <div class="job-actions">
+
+    <button><i class="fa-solid fa-heart"> </i></button>
+    <button><i class="fa-solid fa-comment"></i> Comment</button>
+    <button><i class="fa-solid fa-share"></i> Share</button>
+    <button><i class="fa-solid fa-star"></i> Favourite</button>
+  </div>
+
+            </section>
+        </main>
+
+        <aside class="sidebar-right">
+               
+                <div class="ad">
+                    <img src="img/ads.PNG" alt="Ad">
+                </div>
+                <section class="first">
+ 
+                <div class="right-job">              
+        
+                        <img src="img/airtel.png" alt="" class="tag-logo">
+                    <div class="right-job-head">
+                        <span>Airtel Rwanda</span>
+                        <button class="close">&#10005;</button>
+                    </div>
+                    
+                    <h4>Network & System Administrator [Full-Time]</h4>
+                    <div class="job-meta">Telecommunication</div>
+                    <div class="job-countdown">
+                        <div><strong>04</strong><span>Days</span></div>
+                        <div><strong>08</strong><span>Hours</span></div>
+                        <div><strong>44</strong><span>Minutes</span></div>
+                    </div>
+                </section>
+                <section class="second">
+                    <div class="job-description">
+                        <h5>Job Description</h5>
+                        <p>This job is based in Kigali. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                        <h5>Number of Positions</h5>
+                        <p>Open positions: 3</p>
+                        <h5>Direct Supervisor</h5>
+                        <p>Head of Infrastructure</p>
+                        <h5>Duties and Responsibilities</h5>
+                        <ul>
+                            <li>Manage network devices and servers.</li>
+                            <li>Monitor system uptime and performance.</li>
+                            <li>Provide on-call support when needed.</li>
+                        </ul>
+                        <h5>Qualifications</h5>
+                        <p>Bachelor degree in IT or related field.</p>
+                        <h5>Experience</h5>
+                        <p>2+ years in network administration.</p>
+                        <h5>Certificate</h5>
+                        <p>CCNA or equivalent.</p>
+                    </div>
+                    </section>
+                </div>
+        </aside>
+    </div>
+</body>
+</html>
